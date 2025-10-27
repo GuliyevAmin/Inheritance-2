@@ -1,0 +1,14 @@
+C:\Users\quliy\source\repos\Inheritance-2\Inheritance-2\bin\Debug\net8.0\Inheritance-2.exe
+C:\Users\quliy\source\repos\Inheritance-2\Inheritance-2\bin\Debug\net8.0\Inheritance-2.deps.json
+C:\Users\quliy\source\repos\Inheritance-2\Inheritance-2\bin\Debug\net8.0\Inheritance-2.runtimeconfig.json
+C:\Users\quliy\source\repos\Inheritance-2\Inheritance-2\bin\Debug\net8.0\Inheritance-2.dll
+C:\Users\quliy\source\repos\Inheritance-2\Inheritance-2\bin\Debug\net8.0\Inheritance-2.pdb
+C:\Users\quliy\source\repos\Inheritance-2\Inheritance-2\obj\Debug\net8.0\Inheritance-2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\quliy\source\repos\Inheritance-2\Inheritance-2\obj\Debug\net8.0\Inheritance-2.AssemblyInfoInputs.cache
+C:\Users\quliy\source\repos\Inheritance-2\Inheritance-2\obj\Debug\net8.0\Inheritance-2.AssemblyInfo.cs
+C:\Users\quliy\source\repos\Inheritance-2\Inheritance-2\obj\Debug\net8.0\Inheritance-2.csproj.CoreCompileInputs.cache
+C:\Users\quliy\source\repos\Inheritance-2\Inheritance-2\obj\Debug\net8.0\Inheritance-2.dll
+C:\Users\quliy\source\repos\Inheritance-2\Inheritance-2\obj\Debug\net8.0\refint\Inheritance-2.dll
+C:\Users\quliy\source\repos\Inheritance-2\Inheritance-2\obj\Debug\net8.0\Inheritance-2.pdb
+C:\Users\quliy\source\repos\Inheritance-2\Inheritance-2\obj\Debug\net8.0\Inheritance-2.genruntimeconfig.cache
+C:\Users\quliy\source\repos\Inheritance-2\Inheritance-2\obj\Debug\net8.0\ref\Inheritance-2.dll
